@@ -1,0 +1,15 @@
+# Sensitive configuration
+.env
+config.local.php
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/

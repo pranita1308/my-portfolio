@@ -1,0 +1,103 @@
+@keyframes float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-13px);
+    }
+
+}
+
+@keyframes blink {
+
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+}
+
+@keyframes pulse {
+
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.5);
+    }
+
+    50% {
+        box-shadow: 0 0 0 9px rgba(52, 211, 153, 0);
+    }
+
+}
+
+@keyframes entrance {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.hero-content {
+    animation: entrance 0.9s ease both;
+}
+
+.hero-visual {
+    animation: entrance 1s ease both;
+}
+
+.floating-card {
+    animation: float 4s ease-in-out infinite;
+}
+
+.card-two {
+    animation-delay: 1s;
+}
+
+.card-three {
+    animation-delay: 2s;
+}
+
+.cursor {
+    animation: blink 0.8s infinite;
+}
+
+.status-dot {
+    animation: pulse 2s infinite;
+}
+
+.reveal.pending {
+    opacity: 0;
+    transform: translateY(35px);
+}
+
+.reveal.visible {
+    animation: entrance 0.7s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal.pending {
+        opacity: 1;
+        transform: none;
+    }
+
+}
